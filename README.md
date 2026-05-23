@@ -7,7 +7,7 @@ The project demonstrates CRUD operations for managing books and authors using ha
 
 The API is tested using Swagger, Postman, and Fiddler.
 
----
+--- 
 
 # Features
 
